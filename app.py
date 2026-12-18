@@ -10,6 +10,7 @@ from rag.conversation import rag_turn
 from rag import tracing
 
 VERSION = "RAG v2"   # étiquette affichée dans le bandeau
+
 EXAMPLES = ["Peut-on nettoyer une plaque texturée avec de l'acétone ?",
             "Comment calibrer la première couche de ma MK3S+ ?",
             "Que s'est-il passé dans l'incident OctoPrint #5201 ?"]

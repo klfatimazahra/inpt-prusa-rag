@@ -7,19 +7,19 @@ Passages notés `doc_id · location`. Pas de copie du texte des passages dans ce
 
 ## 1. Baseline locale
 
-| Question | Méthode | k | Passages (doc_id · location) | Citations justifiées ? |
-|---|---|---|---|---|
-| Acétone · plaque texturée | dense | 5 | | |
-| | bm25 | 5 | | |
-| | hybride | 5 | | |
-| Première couche MK3S+ | dense | 5 | | |
-| | bm25 | 5 | | |
-| | hybride | 5 | | |
-| Incident #5201 | dense | 5 | | |
-| | bm25 | 5 | | |
-| | hybride | 5 | | |
-| (une des trois) | hybride | 1 | | |
-| | hybride | 10 | | |
+| Question                     | Méthode | k  | Passages (doc_id · location)                                                                                                                                                                                                        | Citations justifiées ? |
+| ---------------------------- | -------- | -- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------- |
+| Acétone · plaque texturée | dense    | 5  | [1]  first_layer - sec.6: Acétone - partie 1/1 [2] first_layer · sec.8: Resurfaçage - partie 2/2 [3] first_layer · sec.7: Colle - partie 2/2 [4] handbook_mk3s_fr · p.60 - partie 3/3 [5] handbook_mk3s_fr · p.16 - partie 2/2 |                         |
+|                              | bm25     | 5  |                                                                                                                                                                                                                                      |                         |
+|                              | hybride  | 5  |                                                                                                                                                                                                                                      |                         |
+| Première couche MK3S+       | dense    | 5  |                                                                                                                                                                                                                                      |                         |
+|                              | bm25     | 5  |                                                                                                                                                                                                                                      |                         |
+|                              | hybride  | 5  |                                                                                                                                                                                                                                      |                         |
+| Incident #5201               | dense    | 5  |                                                                                                                                                                                                                                      |                         |
+|                              | bm25     | 5  |                                                                                                                                                                                                                                      |                         |
+|                              | hybride  | 5  |                                                                                                                                                                                                                                      |                         |
+| (une des trois)              | hybride  | 1  |                                                                                                                                                                                                                                      |                         |
+|                              | hybride  | 10 |                                                                                                                                                                                                                                      |                         |
 
 Reformulation :
 
@@ -30,39 +30,39 @@ Reformulation :
 ## 2. Cloud contre local
 
 | Question | Méthode | Mêmes passages qu'en local ? | Même premier passage ? |
-|---|---|---|---|
-| | dense | | |
-| | bm25 | | |
-| | hybride | | |
+| -------- | -------- | ----------------------------- | ----------------------- |
+|          | dense    |                               |                         |
+|          | bm25     |                               |                         |
+|          | hybride  |                               |                         |
 
 Pourquoi le dense diffère, en une phrase :
 
 ## 3. Smoke test du déploiement
 
-| Vérification | OK ? | Remarque |
-|---|---|---|
-| Streamlit local arrêté, URL accessible | | |
-| Dense, BM25, hybride | | |
-| Deux onglets, deux historiques | | |
-| Sources et passages | | |
-| Aucun secret visible | | |
-| Navigation privée refusée | | |
-| Démarrage à froid (durée) | | |
+| Vérification                            | OK ? | Remarque |
+| ---------------------------------------- | ---- | -------- |
+| Streamlit local arrêté, URL accessible |      |          |
+| Dense, BM25, hybride                     |      |          |
+| Deux onglets, deux historiques           |      |          |
+| Sources et passages                      |      |          |
+| Aucun secret visible                     |      |          |
+| Navigation privée refusée              |      |          |
+| Démarrage à froid (durée)             |      |          |
 
 Latence perçue sur une question, à chaud :
 
 ## 4. Anomalies
 
-| Scénario | Observation | Diagnostic |
-|---|---|---|
-| « Bonjour, comment vas-tu ? » | | |
-| « Qui es-tu ? » | | |
-| SuperPINDA | | |
-| Incident #5201 : firmware et port série | | |
-| Bambu Lab X1 Carbon | | |
-| Suivi ambigu | | |
-| top-k = 1, 5, 10 | | |
-| Requêtes rapides | | |
+| Scénario                                | Observation | Diagnostic |
+| ---------------------------------------- | ----------- | ---------- |
+| « Bonjour, comment vas-tu ? »          |             |            |
+| « Qui es-tu ? »                        |             |            |
+| SuperPINDA                               |             |            |
+| Incident #5201 : firmware et port série |             |            |
+| Bambu Lab X1 Carbon                      |             |            |
+| Suivi ambigu                             |             |            |
+| top-k = 1, 5, 10                         |             |            |
+| Requêtes rapides                        |             |            |
 
 Détail des trois anomalies retenues. Localisation : routage conversationnel, reformulation, retrieval, génération, latence ou quotas d'API.
 
